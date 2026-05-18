@@ -35,7 +35,7 @@ function App() {
   const fetchCandidates = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/candidates"
+        "https://candidate-shortlisting-system-backend-dcpq.onrender.com/api/candidates"
       );
 
       setCandidates(response.data);
@@ -74,7 +74,7 @@ function App() {
       };
 
       const response = await axios.post(
-        "http://localhost:5000/api/candidates",
+        "https://candidate-shortlisting-system-backend-dcpq.onrender.com/api/candidates",
         formattedCandidate
       );
 
@@ -111,7 +111,7 @@ function App() {
 
     try {
       const response = await axios.delete(
-        `http://localhost:5000/api/candidates/${id}`
+        `https://candidate-shortlisting-system-backend-dcpq.onrender.com/api/candidates/${id}`
       );
 
       alert(response.data.message);
@@ -137,7 +137,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/candidates/match",
+        "https://candidate-shortlisting-system-backend-dcpq.onrender.com/api/candidates/match",
         {
           requiredSkills: jobData.requiredSkills
             .split(",")
@@ -162,7 +162,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/candidates/ai-shortlist",
+        "https://candidate-shortlisting-system-backend-dcpq.onrender.com/api/candidates/ai-shortlist",
         {
           requiredSkills: jobData.requiredSkills
             .split(",")
